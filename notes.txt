@@ -1,0 +1,23 @@
+NOTES - Battery Warranty Claims Dashboard
+=========================================
+
+What I would add with more time
+-------------------------------
+1. Persistence: connect the page to the real API so claims survive a refresh (right now they live in memory only).
+2. Login and roles, as described in proposal.pdf.
+3. A "New claim" form with validation (serial number format, model list, city).
+4. Sorting by column, pagination, and a date-range filter.
+5. Claim detail drawer with the full status history and a remarks box (e.g. reason for rejection).
+6. An undo / confirm step before Approve or Reject, since those are final.
+7. Export to CSV, and a small chart of claims per city / per model.
+8. Automated tests for the stage rules and search/filter logic; accessibility audit.
+
+Design decisions
+----------------
+- Stage flow: New -> Inspection -> Approved or Rejected. From Inspection the staff chooses Approve or Reject; closed claims have no action.
+- Search and status filter work together, and keep working after a claim is updated.
+- Single self-contained index.html (no libraries), so it opens directly in a browser.
+
+AI tools used
+-------------
+Claude (Anthropic) was used to help draft the code and the proposal layout. I reviewed, tested and understood the final code and can explain or change it in the interview.
