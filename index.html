@@ -48,6 +48,8 @@
   button.ok { background: var(--approved); color: #fff; border-color: var(--approved); }
   button.no { background: var(--rejected); color: #fff; border-color: var(--rejected); }
   .done { color: var(--muted); font-size: .82rem; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 28px; }
+  footer a { color: var(--brand); }
   .empty { padding: 28px; text-align: center; color: var(--muted); }
 </style>
 </head>
@@ -78,6 +80,8 @@
     <div id="empty" class="empty" hidden>No claims match your search.</div>
   </div>
 </main>
+
+<footer>Also submitted: <a href="proposal.pdf" target="_blank">Backend proposal (PDF)</a> · <a href="notes.txt" target="_blank">Notes</a></footer>
 
 <script>
 // Sample data (made up). Stages: New -> Inspection -> Approved | Rejected
